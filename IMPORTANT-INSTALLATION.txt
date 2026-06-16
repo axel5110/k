@@ -1,0 +1,17 @@
+CARBURIO V13 - ENSEIGNES OFFICIELLES
+
+Correction :
+- lit la vraie ligne "Marque" / "Enseigne" / "Opérateur" sur la page officielle quand elle existe
+- ignore les faux titres : placeholder-titre, Informations du point de vente, site gouvernemental
+- si la marque officielle est introuvable, cherche dans OpenStreetMap autour de la station
+- si rien n'est trouvé : affiche Station-service – Ville
+- logos station conservés
+- tri du moins cher au plus cher
+- carte, distance, curseur et Play Store conservés
+
+Test :
+/api/carburants?q=Paris&fuel=gazole&radius=30
+
+Dans le JSON, vérifie :
+nameFix = V13 cherche la vraie ligne Marque officielle puis OSM
+nameSource = Enseigne officielle ou Enseigne reconnue OSM
